@@ -1,0 +1,8 @@
+Video URL:
+https://nick2ss.github.io/player/?list=https://raw.githubusercontent.com/nick2ss/ea331ec6f76be266/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://nick2ss.github.io/player/?list=https://raw.githubusercontent.com/nick2ss/ea331ec6f76be266/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/B539LC62/Motu-Patlu-S03-E18-Hungama-Ho-Gaya-1080p-JIO-WEB-DL-AAC2-0-H-264-Dead-Toons-thumbnail.jpg
